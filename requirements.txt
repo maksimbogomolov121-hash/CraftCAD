@@ -1,0 +1,5 @@
+PySide6
+numpy
+pyvista
+pyvistaqt
+build123d
