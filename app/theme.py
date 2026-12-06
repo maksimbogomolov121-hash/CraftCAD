@@ -1,7 +1,9 @@
 import json
 from pathlib import Path
 
-SETTINGS_FILE = Path("settings.json")
+SETTINGS_DIR = Path.home() / ".craftcad"
+SETTINGS_DIR.mkdir(parents=True, exist_ok=True)
+SETTINGS_FILE = SETTINGS_DIR / "settings.json"
 
 PALETTES = {
     "dark": {
